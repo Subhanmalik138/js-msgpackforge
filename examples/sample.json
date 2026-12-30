@@ -1,0 +1,9 @@
+{
+  "service": "billing",
+  "retries": 3,
+  "ok": true,
+  "tags": ["eu", "prod"],
+  "ratio": 0.75,
+  "blob": { "$bin": "3q2+7w==" },
+  "when": { "$timestamp": "2026-12-30T11:00:00.000Z" }
+}
